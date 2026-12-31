@@ -4,6 +4,8 @@ This repository contains a starter Jupyter notebook for a banking credit-risk ex
 
 ## Current notebook scope
 
+Use `Bank_Project_Clean.ipynb` for new runs. It keeps the notebook source, clears stale saved outputs from the previous computer and uses portable data paths. `Bank_Project.ipynb` is retained as the original reference copy.
+
 The current notebook includes:
 - A short business introduction to loan-default risk.
 - Basic Python data-analysis imports and display settings.
@@ -25,7 +27,7 @@ The notebook now uses these relative paths instead of a path tied to one compute
 
 ## Run
 
-Install the packages used in the notebook, open `Bank_Project.ipynb` in Jupyter, and run the cells in order after adding the two data files.
+Install the packages used in the notebook, open `Bank_Project_Clean.ipynb` in Jupyter, and run the cells in order after adding the two data files.
 
 ## Next steps
 
