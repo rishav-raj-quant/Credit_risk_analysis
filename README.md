@@ -1,27 +1,34 @@
 # Credit Risk Analysis
 
-This repository contains a notebook-based exploratory analysis of loan application data. The aim is to understand patterns associated with repayment difficulties and to practice using data analysis to support credit-risk questions.
+This repository contains a starter Jupyter notebook for a banking credit-risk exploratory data analysis exercise. The notebook introduces the lending-risk problem, imports the application datasets and loads them into pandas DataFrames.
 
-## Data used
+## Current notebook scope
 
-The notebook is set up to read two CSV files:
+The current notebook includes:
+- A short business introduction to loan-default risk.
+- Basic Python data-analysis imports and display settings.
+- Loading of `application_data.csv` and `previous_application.csv`.
 
-- `application_data.csv`
-- `previous_application.csv`
+The notebook currently stops after loading the two datasets. It does not yet contain the later EDA, feature analysis or predictive modelling steps. I have kept the project description at that level rather than claiming a completed credit-scoring model.
 
-The data files are not stored in this repository. The notebook currently contains local file paths from the original working environment; update those paths to point to your own copies before running it. Do not commit customer-level or otherwise sensitive banking data.
+## Data
 
-## Analysis workflow
+The datasets are not included in this repository. Place the permitted source files in a local `data/` folder:
 
-The notebook introduces the business problem and loads the current and previous application tables for inspection. It is an exploratory analysis exercise; this repository does not currently document a deployed credit-scoring API or a production lending decision system.
+```text
+data/
+  application_data.csv
+  previous_application.csv
+```
 
-## Running the notebook
+The notebook now uses these relative paths instead of a path tied to one computer. Do not commit private or customer-identifiable banking data.
 
-1. Install the packages listed in `requirements.txt` or use the supplied `environment.yml`.
-2. Obtain the permitted dataset files from their original source.
-3. Update the two CSV paths in `Bank_Project.ipynb`.
-4. Open the notebook in Jupyter and run the cells in order.
+## Run
 
-## Scope and limitations
+Install the packages used in the notebook, open `Bank_Project.ipynb` in Jupyter, and run the cells in order after adding the two data files.
 
-The notebook is intended for learning and analysis. It should not be used to approve or reject real loan applications. Any future predictive model would need a clearly defined target, leakage checks, time-aware validation where appropriate, calibration, fairness assessment and documented model limitations.
+## Next steps
+
+Continue with missing-value analysis, target and class-balance checks, univariate and bivariate analysis, feature relationships, and documented findings. Any predictive model should be a separate step with leakage checks, a time-aware or otherwise justified validation strategy, calibration and fairness assessment.
+
+This is a learning exercise and should not be used to make real lending decisions.
